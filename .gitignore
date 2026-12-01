@@ -1,3 +1,7 @@
+# advent of code stuff to avoid providing my input files
+inputs/
+data/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +225,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+node_modules/
