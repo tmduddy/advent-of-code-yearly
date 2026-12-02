@@ -27,5 +27,4 @@ def part_2():
     return result
 
 print('part 1: ', part_1())
-
 print('part 2: ', part_2())

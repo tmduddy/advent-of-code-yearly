@@ -1,6 +1,7 @@
 # advent of code stuff to avoid providing my input files
 inputs/
-data/
+data/**
+test_data/**
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
