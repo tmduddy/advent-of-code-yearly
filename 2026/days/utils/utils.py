@@ -1,12 +1,12 @@
-def read_file(day_number: str, is_test: bool = False) -> [str]: 
-    data = [];
+def read_file(day_number: str, is_test: bool = False) -> [str]:
+    data = []
     if is_test:
-        file_name = f'test_data/day_{day_number}.txt'
+        file_name = f"test_data/day_{day_number}.txt"
     else:
-        file_name = f'data/day_{day_number}.txt'
+        file_name = f"data/day_{day_number}.txt"
 
-    with open(file_name, 'r') as f:
+    with open(file_name, "r") as f:
         for row in f:
-            data.append(row.strip());
+            data.append(row.strip())
 
     return data
